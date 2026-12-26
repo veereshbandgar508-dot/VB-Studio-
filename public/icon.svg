@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="vbBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05060A" />
+      <stop offset="55%" stop-color="#0B1020" />
+      <stop offset="100%" stop-color="#110B22" />
+    </linearGradient>
+    <linearGradient id="vbStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+    <radialGradient id="vbGlow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.28" />
+      <stop offset="65%" stop-color="#7C3AED" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Rounded app tile background -->
+  <rect width="512" height="512" rx="112" fill="url(#vbBg)" />
+  <rect width="512" height="512" rx="112" fill="url(#vbGlow)" />
+  <rect
+    x="22"
+    y="22"
+    width="468"
+    height="468"
+    rx="94"
+    fill="none"
+    stroke="url(#vbStroke)"
+    stroke-width="6"
+    stroke-opacity="0.55"
+  />
+
+  <!-- Sleek geometric V mark -->
+  <path
+    d="M118 164 L188 348 L216 348 L272 200"
+    fill="none"
+    stroke="url(#vbStroke)"
+    stroke-width="34"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Minimal B monogram accent -->
+  <path
+    d="M294 164 H348 C378 164 398 182 398 208 C398 228 386 244 366 250 C390 256 404 274 404 298 C404 328 382 348 348 348 H294 V164 Z"
+    fill="none"
+    stroke="#F1F5F9"
+    stroke-width="26"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M294 252 H352"
+    fill="none"
+    stroke="#F1F5F9"
+    stroke-width="22"
+    stroke-linecap="round"
+  />
+</svg>
